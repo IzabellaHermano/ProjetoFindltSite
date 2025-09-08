@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FINDLT - Localizador de Objetos - Tag</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="imagens/findlt(icon).png" />
+  <link rel="stylesheet" type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Coral+Pixels&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Tagesschrift&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img id="imgLogo" src="imagens/findlt  (tranparente com escrita).png" alt="FindItLogo" />
+    </div>
+    <div class="pesquisar">
+      <h2><input type="text" required> <i class="ph ph-magnifying-glass"></i></h2>
+    </div>
+    <div class="Cadastro">
+      <ul>
+        <li id="cadastro">
+          <a href="cadastroUsuario.html">Cadastro</a>
+        </li>
+        <li id="login"><a href="login.html">Login</a></li>
+        <button id="temaFundo" class="fundo">Tema</button>
+      </ul>
+    </div>
+  </header>
+  <nav>
+    <ul class="menu">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="index.html">Sobre</a></li>
+      <li><a href="#contatto">Contato</a></li>
+      <li><a href="cadatroTag.html">Cadastro de Tag</a></li>
+      <li><a href="localizador.html">Localizador</a></li>
+    </ul>
+  </nav>
+
+
+  <div id="tag">
+    <h1>Cadastro de Tag</h1>
+    <form>
+      <label for="nomeTag">ID da Tag:</label>
+      <input type="text" id="nomeTag" placeholder="ID da Tag" />
+
+      <label for="descricaoTag">Descrição do Objeto:</label>
+      <input type="text" id="descricaoTag" placeholder="Descrição da Tag" />
+
+      <button type="button" onclick="adicionarTag()">Adicionar Tag</button>
+      <button type="button" onclick="limparTudo()">Limpar Tudo</button>
+
+
+    </form>
+    <div id="listaTag">
+      <ul id="lista"></ul>
+    </div>
+  </div>
+  <section id="contatto">
+    <h1>FALE CONOSCO</h1>
+    <div id="contato-info">
+      <p><strong><i class="ph ph-map-pin-plus"></i> Rua das Tags, 123 - Cidade Tecnologia</strong></p>
+      <p><strong><i class="ph ph-phone"></i> (11) 98765-4321</strong></p>
+      <p><strong><i class="ph ph-envelope-simple-open"></i> contato@findlttag.com</strong></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      &copy; 2025 FindIt - Todos os direitos reservados a Izabella Hermano.
+    </p>
+  </footer>
+  <script src="script2.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
